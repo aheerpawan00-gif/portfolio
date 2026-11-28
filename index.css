@@ -812,7 +812,7 @@
 }
 
 .clickCTA:after {
-    content: "点击开启声音。";
+    content: "Click to enable sound.";
     line-height: 17px;
     white-space: pre-wrap;
     text-align: center;
@@ -1368,7 +1368,7 @@ section {
 }
 
 .project-modal-image-wrap::after {
-    content: "点击预览";
+    content: "Click to preview";
     position: absolute;
     right: 16px;
     bottom: 16px;
