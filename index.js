@@ -37612,25 +37612,33 @@ class rM {
 const oM = [
     {
       id: 0,
-      name: "Ma Cesium Example",
-      description: "A locally-run Cesium example showcase: pick examples from a sidebar, edit source in Monaco, run and reset in one click. Pure front-end, no backend needed.",
-      image: "images/projects/cesium-project.png",
-      tags: ["cesium", "vue3", "typescript", "vite", "monaco"],
-      alt: "Cesium 3D map example platform",
-      link: "https://github.com/coolxiaoma/Ma-Cesium-Example",
+      name: "Chitrakosha Art Gallery",
+      description: "Website design for Chitrakosha, a curated online art gallery that supports emerging artists and brings art closer to art lovers around the world.",
+      image: "images/projects/chitrakosha/categories.webp",
+      tags: ["ui", "html", "css", "javascript"],
+      alt: "Chitrakosha Art Gallery website design",
+      link: "https://www.chitrakoshaartgallery.com/",
       details: {
-        role: "Solo developer",
-        period: "2026.07 - 2026.08",
-        overview: "An example platform for learning Cesium and validating business effects: browse examples by group on the left, edit TypeScript in Monaco on the right, and compile, run and render to the 3D globe instantly in the browser. Examples focus on effects common in real projects (points, polygons, 3D polygons, billboards, radar ellipse ranges, camera fly-ins, etc.).",
-        features: [
-          "An example registry drives the sidebar and routing, grouped as \"Getting Started / Entity / Camera\"",
-          "Edit TypeScript online in Monaco: view source and run changes instantly (Ctrl/⌘ + Enter)",
-          "In-browser transpiling with Sucrase plus platform-injected Cesium, using a setup(viewer) / destroy() lifecycle",
-          "Reset to the original source; if a scene breaks, \"Rebuild Globe\" destroys and recreates the Viewer",
-          "Business-oriented examples: radar scan ranges, device scan-direction billboards, 3D polygons, etc.",
-          "Pure static front-end; optional Cesium Ion Token, falling back to OpenStreetMap imagery when not configured"
+        role: "Website Designer",
+        period: "2026",
+        overview: "Designed the website for Chitrakosha, a curated online art gallery that celebrates creativity and supports emerging artists. The design gives artworks room to breathe and takes its warm, earthy look from the Chitrakosha brand.",
+        gallery: [
+          { src: "images/projects/chitrakosha/categories.webp", alt: "Chitrakosha home page: explore by category" },
+          { src: "images/projects/chitrakosha/featured.webp", alt: "Chitrakosha featured artworks carousel" },
+          { src: "images/projects/chitrakosha/about.webp", alt: "Chitrakosha about section and newsletter sign-up" },
+          { src: "images/projects/chitrakosha/artists.webp", alt: "Chitrakosha artists page" },
+          { src: "images/projects/chitrakosha/concept.webp", alt: "Chitrakosha website concept design" },
+          { src: "images/projects/chitrakosha/logo.webp", alt: "Chitrakosha logo" }
         ],
-        techHighlights: "Vue 3 + TypeScript + Vite; Cesium 3D globe and Entity API; Monaco Editor with local offline editing; Sucrase front-end transpiling playground; vue-router for example routing; vite-plugin-cesium for asset integration."
+        features: [
+          "Category browsing: Explore artworks by Abstract, Landscape, Figurative, Traditional, Sculpture and Digital Art",
+          "Featured artworks: A scrolling carousel showing the artist, medium and price, with add-to-cart on every artwork",
+          "Artist profiles: Senior and junior artists introduced with portraits and short details",
+          "Brand-led look: A warm, earthy palette and elegant serif typography matched to the Chitrakosha logo",
+          "Simple buying: A cart with checkout straight to WhatsApp",
+          "Stay inspired: A newsletter sign-up for new artworks, artists and collections"
+        ],
+        techHighlights: "A static website built with HTML, CSS and JavaScript, hosted on Vercel with its own domain (chitrakoshaartgallery.com)."
       }
     },
     {
@@ -37915,14 +37923,24 @@ class lM {
             <polyline points="15 3 21 3 21 9"/>
             <line x1="10" y1="14" x2="21" y2="3"/>
           </svg>
-          <span>View Repository</span>
+          <span>Visit Website</span>
         </a>
       `
       : "";
+    const gallery = details.gallery && details.gallery.length > 1 ? details.gallery : null;
+    const galleryHtml = gallery
+      ? `<div class="project-modal-gallery">${gallery
+          .map(
+            (g, i) =>
+              `<button type="button" class="project-modal-thumb${i === 0 ? " active" : ""}" data-index="${i}" aria-label="${g.alt}"><img src="${g.src}" alt="${g.alt}" loading="lazy" /></button>`
+          )
+          .join("")}</div>`
+      : "";
     this.domElements.modalContent.innerHTML = `
       <div class="project-modal-image-wrap" role="button" tabindex="0" aria-label="Click to preview full image">
-        <img class="project-modal-image" src="${e.image}" alt="${e.alt}" />
+        <img class="project-modal-image${gallery ? " project-modal-image--gallery" : ""}" src="${e.image}" alt="${e.alt}" />
       </div>
+      ${galleryHtml}
       <div class="project-modal-body">
         <div class="project-modal-header">
           <h2 class="project-modal-title">${e.name}</h2>
@@ -37942,7 +37960,7 @@ class lM {
         <h3 class="project-modal-section-title">Key Features</h3>
         <ul class="project-modal-features">${featuresHtml}</ul>
         <div class="project-modal-tech">
-          <strong>Tech Highlights:</strong>${details.techHighlights}
+          <strong>Tech Highlights:</strong> ${details.techHighlights}
         </div>
         ${linkHtml}
       </div>
@@ -37950,13 +37968,28 @@ class lM {
     const imageWrap = this.domElements.modalContent.querySelector(
       ".project-modal-image-wrap"
     );
+    const mainImage = imageWrap.querySelector(".project-modal-image");
     imageWrap.addEventListener("click", () =>
-      this.openImagePreview(e.image, e.alt)
+      this.openImagePreview(mainImage.getAttribute("src"), mainImage.getAttribute("alt"))
     );
     imageWrap.addEventListener("keydown", (t) => {
       (t.key === "Enter" || t.key === " ") &&
-        (t.preventDefault(), this.openImagePreview(e.image, e.alt));
+        (t.preventDefault(),
+        this.openImagePreview(mainImage.getAttribute("src"), mainImage.getAttribute("alt")));
     });
+    this.domElements.modalContent
+      .querySelectorAll(".project-modal-thumb")
+      .forEach((thumb) => {
+        thumb.addEventListener("click", () => {
+          const g = gallery[Number(thumb.dataset.index)];
+          mainImage.setAttribute("src", g.src);
+          mainImage.setAttribute("alt", g.alt);
+          this.domElements.modalContent
+            .querySelectorAll(".project-modal-thumb")
+            .forEach((x) => x.classList.remove("active"));
+          thumb.classList.add("active");
+        });
+      });
     this.domElements.modalOverlay.classList.add("active");
     document.body.style.overflow = "hidden";
   }
