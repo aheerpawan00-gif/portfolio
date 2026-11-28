@@ -246,8 +246,8 @@ class SiteNotification {
    * @param {string} [options.message]
    * @param {'success'|'warning'|'error'|'info'} [options.type='info']
    * @param {number} [options.duration=5000] — 0 = no auto close
-   * @param {{ text: string, href: string, target?: string }} [options.link] — 单个跳转链接
-   * @param {Array<{ text: string, href: string, target?: string }>} [options.links] — 多个跳转链接
+   * @param {{ text: string, href: string, target?: string }} [options.link] — single link
+   * @param {Array<{ text: string, href: string, target?: string }>} [options.links] — multiple links
    * @param {Function} [options.onClose]
    */
   show(options = {}) {
@@ -275,7 +275,7 @@ class SiteNotification {
         ${message ? `<p class="site-notification__message">${this.escapeHtml(message)}</p>` : ""}
         ${linksHtml}
       </div>
-      <button class="site-notification__close" aria-label="关闭">
+      <button class="site-notification__close" aria-label="Close">
         <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
       </button>
     `;
@@ -363,7 +363,7 @@ class SiteNotification {
     const items = linkList
       .map((item) => {
         const href = this.escapeHtml(item.href);
-        const text = this.escapeHtml(item.text || "查看详情");
+        const text = this.escapeHtml(item.text || "View details");
         const external = this.isExternalUrl(item.href);
         const target =
           item.target || (external ? "_blank" : "_self");
@@ -389,30 +389,30 @@ class SiteNotification {
       this.welcomeShown = true;
 
       this.show({
-        title: "你好，欢迎来访 👋",
+        title: "Hi, welcome! 👋",
         message:
-          "我是小马，专注 Vue3/TypeScript 与可视化体验。欢迎浏览作品集或通过联系方式与我沟通。",
+          "I'm Xiao Ma, focused on Vue3/TypeScript and visual experiences. Feel free to browse my work or get in touch.",
         type: "info",
         duration: 5000,
         links: [
-          { text: "浏览作品集", href: "#work-section" },
+          { text: "View portfolio", href: "#work-section" },
           {
-            text: "技术博客",
+            text: "Tech blog",
             href: "https://blog.csdn.net/m0_46165586",
             target: "_blank",
           },
         ],
       });
       // this.show({
-      //   title: "友情链接",
+      //   title: "Friend links",
       //   message:
-      //     "欢迎访问我的友情链接",
+      //     "Welcome to my friend links",
       //   type: "info",
       //   duration: 5000,
       //   links: [
-      //     { text: "浏览作品集", href: "#work-section" },
+      //     { text: "View portfolio", href: "#work-section" },
       //     {
-      //       text: "技术博客",
+      //       text: "Tech blog",
       //       href: "https://blog.csdn.net/m0_46165586",
       //       target: "_blank",
       //     },
