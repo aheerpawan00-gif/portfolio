@@ -391,16 +391,11 @@ class SiteNotification {
       this.show({
         title: "Hi, welcome! 👋",
         message:
-          "I'm Xiao Ma, focused on Vue3/TypeScript and visual experiences. Feel free to browse my work or get in touch.",
+          "I'm Pawan Yadav, a graphic designer and 2D animator. Feel free to browse my work or get in touch.",
         type: "info",
         duration: 5000,
         links: [
           { text: "View portfolio", href: "#work-section" },
-          {
-            text: "Tech blog",
-            href: "https://blog.csdn.net/m0_46165586",
-            target: "_blank",
-          },
         ],
       });
       // this.show({
@@ -413,7 +408,7 @@ class SiteNotification {
       //     { text: "View portfolio", href: "#work-section" },
       //     {
       //       text: "Tech blog",
-      //       href: "https://blog.csdn.net/m0_46165586",
+      //       href: "#",
       //       target: "_blank",
       //     },
       //   ],
