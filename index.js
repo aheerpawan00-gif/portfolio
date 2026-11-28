@@ -37613,69 +37613,69 @@ const oM = [
     {
       id: 0,
       name: "Ma Cesium Example",
-      description: "本地运行的 Cesium 案例展示，支持侧栏选案例、Monaco 编辑源码、一键运行与重置，纯前端、无需后端。",
+      description: "A locally-run Cesium example showcase: pick examples from a sidebar, edit source in Monaco, run and reset in one click. Pure front-end, no backend needed.",
       image: "images/projects/cesium-project.png",
       tags: ["cesium", "vue3", "typescript", "vite", "monaco"],
-      alt: "Cesium 3D 地图案例平台",
+      alt: "Cesium 3D map example platform",
       link: "https://github.com/coolxiaoma/Ma-Cesium-Example",
       details: {
-        role: "独立开发",
+        role: "Solo developer",
         period: "2026.07 - 2026.08",
-        overview: "面向 Cesium 学习与业务效果验证的案例平台：左侧按分组浏览案例，右侧 Monaco 编辑 TypeScript，浏览器内即时编译执行并渲染到三维地球；案例以实际项目常见效果为主（点/面/3D 多边形、Billboard、雷达椭圆范围、相机飞入等）。",
+        overview: "An example platform for learning Cesium and validating business effects: browse examples by group on the left, edit TypeScript in Monaco on the right, and compile, run and render to the 3D globe instantly in the browser. Examples focus on effects common in real projects (points, polygons, 3D polygons, billboards, radar ellipse ranges, camera fly-ins, etc.).",
         features: [
-          "案例注册表驱动侧栏与路由，按「入门 / Entity / 相机」分组展示",
-          "Monaco 在线编辑 TypeScript，支持查看源码、修改后即时运行（Ctrl/⌘ + Enter）",
-          "Sucrase 浏览器内转译 + 平台注入 Cesium，约定 setup(viewer) / destroy() 生命周期",
-          "支持重置原始源码、场景异常时「重建地球」销毁并重建 Viewer",
-          "案例贴近业务：雷达扫描范围、设备扫描方向 Billboard、3D 多边形等",
-          "纯静态前端，可选 Cesium Ion Token，未配置时回退 OpenStreetMap 影像"
+          "An example registry drives the sidebar and routing, grouped as \"Getting Started / Entity / Camera\"",
+          "Edit TypeScript online in Monaco: view source and run changes instantly (Ctrl/⌘ + Enter)",
+          "In-browser transpiling with Sucrase plus platform-injected Cesium, using a setup(viewer) / destroy() lifecycle",
+          "Reset to the original source; if a scene breaks, \"Rebuild Globe\" destroys and recreates the Viewer",
+          "Business-oriented examples: radar scan ranges, device scan-direction billboards, 3D polygons, etc.",
+          "Pure static front-end; optional Cesium Ion Token, falling back to OpenStreetMap imagery when not configured"
         ],
-        techHighlights: "Vue 3 + TypeScript + Vite；Cesium 三维地球与 Entity API；Monaco Editor 本地离线编辑；Sucrase 前端转译执行 playground；vue-router 案例路由；vite-plugin-cesium 资源集成。"
+        techHighlights: "Vue 3 + TypeScript + Vite; Cesium 3D globe and Entity API; Monaco Editor with local offline editing; Sucrase front-end transpiling playground; vue-router for example routing; vite-plugin-cesium for asset integration."
       }
     },
     {
       id: 1,
-      name: "个人展示平台",
-      description: "基于 React 的个人作品与介绍站点，以 GSAP 滚动叙事与现代前端技术栈呈现项目、技能与经历，兼顾作品展示与技术练习。",
+      name: "Personal Showcase Platform",
+      description: "A React-based personal portfolio and intro site that presents projects, skills and experience through GSAP scroll storytelling and a modern front-end stack, doubling as technical practice.",
       image: "images/projects/personal-website.png",
       tags: ["react", "typescript", "vite", "Tailwind CSS", "GSAP"],
-      alt: "小马个人展示平台",
+      alt: "Xiao Ma personal showcase platform",
       link: "https://github.com/coolxiaoma/personal-website",
       details: {
-        role: "独立开发",
+        role: "Solo developer",
         period: "2025.12 - 2026.02",
-        overview: "前端技术迭代快，却缺少完整展示项目、技能与经验的平台。选用许久未碰的 React，结合 Vite、TypeScript、React Router、Tailwind CSS、Zustand、shadcn/ui、GSAP 等技术，亲手搭建个人展示站——既是作品本身，也是技术练习场。",
+        overview: "Front-end tech moves fast, yet there was no single place to showcase projects, skills and experience. Using React (untouched for a while) with Vite, TypeScript, React Router, Tailwind CSS, Zustand, shadcn/ui and GSAP, I built my own showcase site, which is both a piece of work and a practice ground.",
         features: [
-          "欢迎动效：首次进入播放 Lottie 欢迎动画，状态由 Zustand 管理，避免重复打扰",
-          "滚动叙事：GSAP + ScrollTrigger 驱动分区入场与滚动动画，强化浏览节奏",
-          "主题切换：支持亮色 / 暗色模式（默认暗色），适配不同浏览偏好",
-          "视觉分区：Canvas 星空背景、Lottie 插画等元素，丰富个人介绍沉浸感",
-          "路由懒加载：React Router 按需加载页面，降低首屏体积",
-          "组件体系：基于 shadcn/ui（Radix）与 Tailwind CSS 搭建可复用 UI"
+          "Welcome animation: a Lottie intro plays on first visit, with state managed by Zustand to avoid repeats",
+          "Scroll storytelling: GSAP + ScrollTrigger drive section entrances and scroll animations to shape the browsing rhythm",
+          "Theme switching: light / dark mode (dark by default) to suit different preferences",
+          "Visual sections: a Canvas starfield background, Lottie illustrations and more for an immersive intro",
+          "Lazy-loaded routes: React Router loads pages on demand to cut initial bundle size",
+          "Component system: reusable UI built on shadcn/ui (Radix) and Tailwind CSS"
         ],
-        "techHighlights": "React 19 + TypeScript + Vite 7 构建，GSAP / Lottie 驱动动效，Zustand 轻量状态管理，Tailwind CSS 4 与 shadcn/ui 统一视觉与交互体验。"
+        "techHighlights": "Built with React 19 + TypeScript + Vite 7; GSAP / Lottie drive the animations; Zustand for lightweight state management; Tailwind CSS 4 and shadcn/ui keep visuals and interaction consistent."
       }
     },
     {
       id: 2,
-      name: "MaFreeTool 工具箱",
+      name: "MaFreeTool Toolbox",
       description:
-        "提供文本处理、图片编辑、数据转换、媒体处理等实用工具，开箱即用。",
+        "Practical out-of-the-box tools for text processing, image editing, data conversion, media handling and more.",
       image: "images/projects/MaFreeTool.png",
       tags: ["React 19", "TypeScript", "Vite 6", "Tailwind CSS"],
-      alt: "开箱即用的工具集项目",
+      alt: "Out-of-the-box toolkit project",
       link: "https://github.com/coolxiaoma/MaFreeTool",
       details: {
-        role: "独立开发",
+        role: "Solo developer",
         period: "2026.07 - 2026.08",
-        overview: "提供文本处理、图片编辑、数据转换、媒体处理等实用工具，开箱即用。",
+        overview: "Practical out-of-the-box tools for text processing, image editing, data conversion, media handling and more.",
         features: [
-          "文本处理：支持文本的在线翻译、代码高亮、文本格式化、JSON 格式化等工具",
-          "图片编辑：支持图片片格式转换、图片快速编辑、AI 图片检测等工具",
-          "数据工具：支持数据的表格格式转换、数学公式编辑、思维导图等工具",
-          "其它工具：支持显存计算器、图片转提示词、简历生成器等工具"
+          "Text processing: online translation, code highlighting, text formatting, JSON formatting and more",
+          "Image editing: image format conversion, quick edits, AI image detection and more",
+          "Data tools: table format conversion, math formula editing, mind maps and more",
+          "Other tools: VRAM calculator, image-to-prompt, resume generator and more"
         ],
-        techHighlights: "React 19 + TypeScript + Vite 6 + Tailwind CSS 构建，提供实用的工具集，开箱即用。"
+        techHighlights: "Built with React 19 + TypeScript + Vite 6 + Tailwind CSS, offering a practical, out-of-the-box toolkit."
       }
     },
   ],
@@ -37705,7 +37705,7 @@ const oM = [
     mongodb:'<div class="work-item-tag" style="background: #4fe461;">MongoDB</div>',
     express:
       '<div class="work-item-tag" style="background: #333;">Express</div>',
-    ui: '<div class="work-item-tag" style="background: #CA49F8;">UI 设计</div>',
+    ui: '<div class="work-item-tag" style="background: #CA49F8;">UI Design</div>',
     cesium:
       '<div class="work-item-tag" style="background: #2f69ff; color: white;">Cesium</div>',
     vite:
@@ -37760,7 +37760,7 @@ class lM {
                 </div>
                 <div class="work-item-button-container row">
                     <div id="work-item-detail-button-${e.id}" class="work-item-detail-button small-button center orange-hover" style="width: 100%; margin: 0;">
-                        查看详情
+                        View Details
                     </div>
                 </div>
                 ${e.bannerIcons ? this.renderBanner(e) : ""}
@@ -37779,7 +37779,7 @@ class lM {
                   (n) =>
                     `<img src="${n.src}" alt="${n.alt}" height="64" width="64"/>`
                 )}
-                <span>今日<br>推荐网站</span>
+                <span>Site of<br>the Day</span>
             </div>
         `),
       t
@@ -37828,7 +37828,7 @@ class lM {
         // Render only the "Live View" button if a live view link is present
         t = `
             <div id="work-item-orange-button-${e.id}" class="work-item-orange-button small-button center orange-hover" style="width: 100%; margin: 0;">
-                在线预览
+                Live Preview
             </div>
         `;
     } else if (e.twitter) {
@@ -37838,14 +37838,14 @@ class lM {
                 <svg fill="#ffffff" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="24px" height="24px" style="margin-right: 5px">    
                     <path d="M28,6.937c-0.957,0.425-1.985,0.711-3.064,0.84c1.102-0.66,1.947-1.705,2.345-2.951c-1.03,0.611-2.172,1.055-3.388,1.295 c-0.973-1.037-2.359-1.685-3.893-1.685c-2.946,0-5.334,2.389-5.334,5.334c0,0.418,0.048,0.826,0.138,1.215 c-4.433-0.222-8.363-2.346-10.995-5.574C3.351,6.199,3.088,7.115,3.088,8.094c0,1.85,0.941,3.483,2.372,4.439 c-0.874-0.028-1.697-0.268-2.416-0.667c0,0.023,0,0.044,0,0.067c0,2.585,1.838,4.741,4.279,5.23 c-0.447,0.122-0.919,0.187-1.406,0.187c-0.343,0-0.678-0.034-1.003-0.095c0.679,2.119,2.649,3.662,4.983,3.705 c-1.825,1.431-4.125,2.284-6.625,2.284c-0.43,0-0.855-0.025-1.273-0.075c2.361,1.513,5.164,2.396,8.177,2.396 c9.812,0,15.176-8.128,15.176-15.177c0-0.231-0.005-0.461-0.015-0.69C26.38,8.945,27.285,8.006,28,6.937z"/>
                 </svg>
-                持续关注
+                Stay Tuned
             </div>
         `;
     } else {
         // Render a "Work in progress" button if no liveview or Twitter link is present
         t = `
             <div id="work-item-gray-button-${e.id}" class="work-item-gray-button center" style="width: 100%; background: #a7adb8; cursor: unset;">
-                开发中
+                In Development
             </div>
         `;
     }
@@ -37900,7 +37900,7 @@ class lM {
     if (!details) return;
     const featuresHtml = details.features
       .map((f) => {
-        const colonIdx = f.indexOf("：");
+        const colonIdx = f.search(/[：:]/);
         if (colonIdx > -1) {
           return `<li><strong>${f.substring(0, colonIdx)}</strong>${f.substring(colonIdx)}</li>`;
         }
@@ -37915,12 +37915,12 @@ class lM {
             <polyline points="15 3 21 3 21 9"/>
             <line x1="10" y1="14" x2="21" y2="3"/>
           </svg>
-          <span>查看项目仓库</span>
+          <span>View Repository</span>
         </a>
       `
       : "";
     this.domElements.modalContent.innerHTML = `
-      <div class="project-modal-image-wrap" role="button" tabindex="0" aria-label="点击预览大图">
+      <div class="project-modal-image-wrap" role="button" tabindex="0" aria-label="Click to preview full image">
         <img class="project-modal-image" src="${e.image}" alt="${e.alt}" />
       </div>
       <div class="project-modal-body">
@@ -37939,10 +37939,10 @@ class lM {
           <div class="project-modal-tags">${this.renderTags(e.tags)}</div>
         </div>
         <p class="project-modal-overview">${details.overview}</p>
-        <h3 class="project-modal-section-title">核心功能</h3>
+        <h3 class="project-modal-section-title">Key Features</h3>
         <ul class="project-modal-features">${featuresHtml}</ul>
         <div class="project-modal-tech">
-          <strong>技术亮点：</strong>${details.techHighlights}
+          <strong>Tech Highlights:</strong>${details.techHighlights}
         </div>
         ${linkHtml}
       </div>
@@ -38038,15 +38038,15 @@ const cM = [
     width: "80%",
   },
   {
-    name: "工程化与性能优化",
+    name: "Engineering & Performance",
     width: "90%",
   },
   {
-    name: "数据可视化",
+    name: "Data Visualization",
     width: "85%",
   },
   {
-    name: "移动端开发",
+    name: "Mobile Development",
     width: "80%",
   },
 ];
