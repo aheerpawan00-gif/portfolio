@@ -37643,25 +37643,37 @@ const oM = [
     },
     {
       id: 1,
-      name: "Personal Showcase Platform",
-      description: "A React-based personal portfolio and intro site that presents projects, skills and experience through GSAP scroll storytelling and a modern front-end stack, doubling as technical practice.",
-      image: "images/projects/personal-website.png",
-      tags: ["react", "typescript", "vite", "Tailwind CSS", "GSAP"],
-      alt: "Pawan Yadav personal showcase platform",
-      link: "https://github.com/coolxiaoma/personal-website",
+      name: "Eternal Ivy: Devil Perfume",
+      description: "Packaging and brand identity for Eternal Ivy, a luxury eau de parfum by Devil Perfume, from the logo and box to posters and print ads in burgundy and gold.",
+      image: "images/projects/devil-perfume/poster-burgundy.webp",
+      tags: ["Packaging", "Brand Identity", "Print Ads"],
+      alt: "Eternal Ivy by Devil Perfume packaging and brand identity",
       details: {
-        role: "Solo developer",
-        period: "2025.12 - 2026.02",
-        overview: "Front-end tech moves fast, yet there was no single place to showcase projects, skills and experience. Using React (untouched for a while) with Vite, TypeScript, React Router, Tailwind CSS, Zustand, shadcn/ui and GSAP, I built my own showcase site, which is both a piece of work and a practice ground.",
-        features: [
-          "Welcome animation: a Lottie intro plays on first visit, with state managed by Zustand to avoid repeats",
-          "Scroll storytelling: GSAP + ScrollTrigger drive section entrances and scroll animations to shape the browsing rhythm",
-          "Theme switching: light / dark mode (dark by default) to suit different preferences",
-          "Visual sections: a Canvas starfield background, Lottie illustrations and more for an immersive intro",
-          "Lazy-loaded routes: React Router loads pages on demand to cut initial bundle size",
-          "Component system: reusable UI built on shadcn/ui (Radix) and Tailwind CSS"
+        role: "Brand & Packaging Designer",
+        period: "2026",
+        overview: "Brand identity and packaging for Eternal Ivy, a 100 ml eau de parfum by Devil Perfume. The look pairs deep burgundy with antique gold, taking its cue from a sculptural, serpent-wrapped bottle, and carries through from the box to posters and newspaper ads.",
+        gallery: [
+          { src: "images/projects/devil-perfume/poster-burgundy.webp", alt: "Eternal Ivy poster" },
+          { src: "images/projects/devil-perfume/box-dieline.webp", alt: "Eternal Ivy box packaging dieline" },
+          { src: "images/projects/devil-perfume/serpentine-box.webp", alt: "Serpentine box packaging concept" },
+          { src: "images/projects/devil-perfume/infographic.webp", alt: "Eternal Ivy fragrance notes poster" },
+          { src: "images/projects/devil-perfume/poster-mirror.webp", alt: "Eternal Ivy poster with mirror and flowers" },
+          { src: "images/projects/devil-perfume/poster-beige.webp", alt: "Eternal Ivy campaign poster" },
+          { src: "images/projects/devil-perfume/poster-dark.webp", alt: "Eternal Ivy poster: more than a scent, a presence" },
+          { src: "images/projects/devil-perfume/newspaper-ad-1.webp", alt: "Eternal Ivy newspaper ad mockup" },
+          { src: "images/projects/devil-perfume/newspaper-ad-2.webp", alt: "Eternal Ivy newspaper ad mockup, second layout" },
+          { src: "images/projects/devil-perfume/sketch.webp", alt: "Pencil sketch of the Eternal Ivy bottle" }
         ],
-        "techHighlights": "Built with React 19 + TypeScript + Vite 7; GSAP / Lottie drive the animations; Zustand for lightweight state management; Tailwind CSS 4 and shadcn/ui keep visuals and interaction consistent."
+        features: [
+          "Logo and wordmark: A horned emblem with the DEVIL PERFUME wordmark in gold",
+          "Box packaging: A carton dieline, 23 cm tall, 17 cm wide and 5 cm deep, with ivy-vine detailing and the logo on the lid",
+          "From sketch to bottle: A pencil sketch developed into a burgundy and gold serpent-wrapped bottle",
+          "Campaign posters: Poster and product-story layouts with fragrance notes and taglines such as \"More than a scent. A presence.\"",
+          "Print ads: Newspaper ad layouts that carry the same look into print",
+          "Second concept: Serpentine, a book-style box with front cover, spine and back panel"
+        ],
+        highlightsLabel: "Design Language:",
+        techHighlights: "Deep burgundy, antique gold and cream with elegant serif lettering, kept consistent from the box to the posters and ads."
       }
     },
     {
@@ -37960,7 +37972,7 @@ class lM {
         <h3 class="project-modal-section-title">Key Features</h3>
         <ul class="project-modal-features">${featuresHtml}</ul>
         <div class="project-modal-tech">
-          <strong>Tech Highlights:</strong> ${details.techHighlights}
+          <strong>${details.highlightsLabel || "Tech Highlights:"}</strong> ${details.techHighlights}
         </div>
         ${linkHtml}
       </div>
