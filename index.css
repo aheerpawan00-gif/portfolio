@@ -1640,7 +1640,7 @@ section {
 
 /* Project modal gallery */
 .project-modal-image--gallery {
-    height: 360px;
+    height: 440px;
     object-fit: contain;
     background: #f4efe8;
 }
