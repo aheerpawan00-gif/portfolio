@@ -37639,7 +37639,7 @@ const oM = [
       description: "A React-based personal portfolio and intro site that presents projects, skills and experience through GSAP scroll storytelling and a modern front-end stack, doubling as technical practice.",
       image: "images/projects/personal-website.png",
       tags: ["react", "typescript", "vite", "Tailwind CSS", "GSAP"],
-      alt: "Xiao Ma personal showcase platform",
+      alt: "Pawan Yadav personal showcase platform",
       link: "https://github.com/coolxiaoma/personal-website",
       details: {
         role: "Solo developer",
@@ -38030,23 +38030,23 @@ class lM {
 }
 const cM = [
   {
-    name: "Vue3 / TypeScript",
-    width: "95%",
-  },
-  {
-    name: "React",
-    width: "80%",
-  },
-  {
-    name: "Engineering & Performance",
+    name: "Adobe Illustrator",
     width: "90%",
   },
   {
-    name: "Data Visualization",
+    name: "Adobe Photoshop",
+    width: "90%",
+  },
+  {
+    name: "Graphic Designing",
     width: "85%",
   },
   {
-    name: "Mobile Development",
+    name: "Photography",
+    width: "80%",
+  },
+  {
+    name: "Brand Identity",
     width: "80%",
   },
 ];
