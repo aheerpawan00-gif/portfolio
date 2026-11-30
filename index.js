@@ -37678,24 +37678,33 @@ const oM = [
     },
     {
       id: 2,
-      name: "MaFreeTool Toolbox",
-      description:
-        "Practical out-of-the-box tools for text processing, image editing, data conversion, media handling and more.",
-      image: "images/projects/MaFreeTool.png",
-      tags: ["React 19", "TypeScript", "Vite 6", "Tailwind CSS"],
-      alt: "Out-of-the-box toolkit project",
-      link: "https://github.com/coolxiaoma/MaFreeTool",
+      name: "Camera Product Photography",
+      description: "Moody, low-key product photography of a glass bottle, styled with sand, stone and dried grass under dramatic directional light.",
+      image: "images/projects/product-photography/bottle-stone-front.webp",
+      tags: ["Photography", "Product", "Low-key Lighting"],
+      alt: "Camera product photography of a glass bottle on sand with a stone",
       details: {
-        role: "Solo developer",
-        period: "2026.07 - 2026.08",
-        overview: "Practical out-of-the-box tools for text processing, image editing, data conversion, media handling and more.",
-        features: [
-          "Text processing: online translation, code highlighting, text formatting, JSON formatting and more",
-          "Image editing: image format conversion, quick edits, AI image detection and more",
-          "Data tools: table format conversion, math formula editing, mind maps and more",
-          "Other tools: VRAM calculator, image-to-prompt, resume generator and more"
+        role: "Photographer",
+        period: "2026",
+        overview: "A camera-shot product photography series built around a glass bottle. Dark backdrops, a single directional light and natural textures bring out the amber glass, its reflections and the mood of each scene.",
+        gallery: [
+          { src: "images/projects/product-photography/bottle-stone-front.webp", alt: "Glass bottle with stone on white sand, front view" },
+          { src: "images/projects/product-photography/bottle-stone-side.webp", alt: "Glass bottle with stone on white sand, side view" },
+          { src: "images/projects/product-photography/bottle-in-hand.webp", alt: "Bottle held in hand against a deep red backdrop" },
+          { src: "images/projects/product-photography/bottle-low-key.webp", alt: "Low-key still life of the bottle with a pen and watch" },
+          { src: "images/projects/product-photography/bottle-top-view.webp", alt: "Top-down view of the bottle with dried grass and a can" },
+          { src: "images/projects/product-photography/cap-top-view.webp", alt: "Top-down close-up of the bottle cap" },
+          { src: "images/projects/product-photography/cap-on-sand.webp", alt: "Bottle cap on sand in warm light" }
         ],
-        techHighlights: "Built with React 19 + TypeScript + Vite 6 + Tailwind CSS, offering a practical, out-of-the-box toolkit."
+        features: [
+          "Low-key lighting: Dark backdrops with directional light that lifts the glass, amber tones and reflections",
+          "Textured styling: Sand, stone and dried grass used as props to add depth and a natural feel",
+          "Varied angles: Front, side, top-down and close-up views of the bottle and its cap",
+          "Lifestyle story: A hand-held shot against a deep red backdrop that adds scale and mood",
+          "Detail shots: A close-up of the cap on sand, shaped by light and shadow"
+        ],
+        highlightsLabel: "Shooting Style:",
+        techHighlights: "Directional light, dark backdrops and textured props with a warm amber palette, shot to make glass and reflections stand out."
       }
     },
   ],
